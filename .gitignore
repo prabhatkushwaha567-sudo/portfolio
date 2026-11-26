@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Archives
+*.zip
